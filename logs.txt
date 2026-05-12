@@ -1,0 +1,12 @@
+[2026-05-12 09:13:42] Intento de registro: {"nombre": "Eduardo", "apellido": "Intento1", "correo": "hola@gmail.com", "celular": "0994163160", "password": "Admin1234@"}
+[2026-05-12 09:13:42] Usuario registrado correctamente: hola@gmail.com
+[2026-05-12 09:14:29] Intento de login: hola@gmail.com
+[2026-05-12 09:14:29] Login exitoso: hola@gmail.com
+[2026-05-12 09:27:34] Intento de registro: {"nombre": "Eduardo", "apellido": "Intento2", "correo": "hola2@gmail.com", "celular": "0988653442", "password": "Admin11@."}
+[2026-05-12 09:27:34] Usuario registrado correctamente: hola2@gmail.com
+[2026-05-12 09:27:50] Intento de login: hola2@gmail.com
+[2026-05-12 09:27:50] Login exitoso: hola2@gmail.com
+[2026-05-12 09:43:11] Intento de registro: {"nombre": "Eduardo", "apellido": "Intentooooo", "correo": "eduardo@gmail.com", "celular": "0988765433", "password": "Admin1234@."}
+[2026-05-12 09:43:11] Usuario registrado correctamente: eduardo@gmail.com
+[2026-05-12 09:43:39] Intento de login: eduardo@gmail.com
+[2026-05-12 09:43:39] Login exitoso: eduardo@gmail.com
